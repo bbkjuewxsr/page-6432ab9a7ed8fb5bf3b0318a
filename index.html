@@ -1,0 +1,199 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Posses - 高性能网络中继与加密传输协议</title><meta name="description" content="Posses 提供严谨、高效的网络中继与加密传输解决方案，保障数据链路的稳定与私密性。"><meta name="keywords" content="Posses, 网络中继, 加密传输, 专线优化, 协议配置"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-836c457f42.soviy.cn/"><meta property="og:type" content="website"><meta property="og:title" content="Posses - 高性能网络中继与加密传输协议"><meta property="og:description" content="Posses 提供严谨、高效的网络中继与加密传输解决方案，保障数据链路的稳定与私密性。"><meta property="og:url" content="https://p-836c457f42.soviy.cn/"><meta property="og:site_name" content="Posses"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-836c457f42.soviy.cn/", "name": "Posses - 高性能网络中继与加密传输协议", "description": "Posses 提供严谨、高效的网络中继与加密传输解决方案，保障数据链路的稳定与私密性。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="6432ab9a7ed8fb5bf3b0318a:31485c9cd1ef16f1104b5486eae7fc71d76c71a778ad4c201e2006aa53172418:82bd5f12bfa97734eccd"></head><body id="top"><style>
+:root {--bg-color: #1e2229;--panel-bg: #262b35;--text-main: #d1d5db;--text-muted: #9ca3af;--accent: #06b6d4;--border-color: #374151}
+* {box-sizing: border-box;margin: 0;padding: 0}
+body {background-color: var(--bg-color);color: var(--text-main);font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;line-height: 1.6}
+header {border-bottom: 1px solid var(--border-color);padding: 0.75rem 2rem;display: flex;justify-content: space-between;align-items: center;background-color: rgba(30, 34, 41, 0.95);position: sticky;top: 0;z-index: 10}
+.logo {font-weight: 700;letter-spacing: 0.1em;color: #ffffff;text-transform: uppercase}
+nav a {color: var(--text-muted);text-decoration: none;margin-left: 2rem;font-size: 0.875rem;transition: color 0.2s}
+nav a:hover {color: var(--accent)}
+main {max-width: 1200px;margin: 0 auto;padding: 4rem 2rem}
+.hero {display: grid;grid-template-columns: 1.2fr 0.8fr;gap: 4rem;align-items: center;margin-bottom: 6rem}
+.hero-content h1 {font-size: 3rem;color: #ffffff;font-weight: 600;margin-bottom: 1.5rem;line-height: 1.2}
+.hero-content p {color: var(--text-muted);font-size: 1.125rem;margin-bottom: 2rem}
+.hero-panel {background-color: var(--panel-bg);border: 1px solid var(--border-color);padding: 2.5rem;border-radius: 4px}
+.hero-panel h3 {color: #ffffff;margin-bottom: 1rem;font-size: 1.25rem}
+.metric-row {display: flex;justify-content: space-between;padding: 0.75rem 0;border-bottom: 1px solid var(--border-color);font-size: 0.9rem}
+.metric-row span:last-child {color: var(--accent);font-family: monospace}
+section {margin-bottom: 6rem}
+h2 {font-size: 2rem;color: #ffffff;margin-bottom: 3rem;font-weight: 500;border-left: 3px solid var(--accent);padding-left: 1rem}
+.grid-3 {display: grid;grid-template-columns: repeat(3, 1fr);gap: 2.5rem}
+.card {padding: 1.5rem 0}
+.card h3 {color: #ffffff;margin-bottom: 0.75rem;font-size: 1.1rem}
+.card p {color: var(--text-muted);font-size: 0.95rem}
+.plan-list {display: flex;flex-direction: column;gap: 1.5rem}
+.plan-item {background-color: var(--panel-bg);border: 1px solid var(--border-color);padding: 2rem;display: grid;grid-template-columns: 2fr 3fr 1.5fr;align-items: center;gap: 2rem}
+.plan-name {font-size: 1.25rem;color: #ffffff;font-weight: 600}
+.plan-features {list-style: none;color: var(--text-muted);font-size: 0.9rem}
+.plan-features li {margin-bottom: 0.4rem}
+.plan-pricing {text-align: right}
+.price-tag {font-size: 1.5rem;color: var(--accent);font-weight: 600;margin-bottom: 0.25rem}
+.price-annual {font-size: 0.8rem;color: var(--text-muted)}
+.faq-list {display: flex;flex-direction: column;gap: 1.5rem}
+.faq-item {background-color: var(--panel-bg);border: 1px solid var(--border-color);padding: 2rem}
+.faq-num {color: var(--accent);font-family: monospace;font-size: 0.875rem;margin-bottom: 0.5rem}
+.faq-question {color: #ffffff;font-size: 1.1rem;margin-bottom: 0.75rem;font-weight: 500}
+.faq-answer {color: var(--text-muted);font-size: 0.95rem}
+footer {border-top: 1px solid var(--border-color);padding: 3rem 2rem;text-align: center;color: var(--text-muted);font-size: 0.875rem}
+@media (max-width: 768px) {
+  .hero {grid-template-columns: 1fr;gap: 2rem}
+  .grid-3 {grid-template-columns: 1fr}
+  .plan-item {grid-template-columns: 1fr;text-align: left}
+  .plan-pricing {text-align: left}
+  header {padding: 0.75rem 1rem}
+  main {padding: 2rem 1rem}
+}
+</style><header>
+  <div class="logo">Posses</div>
+  <nav>
+    <a href="#features">核心架构</a>
+    <a href="#plans">服务配置</a>
+    <a href="#guide">使用说明</a>
+    <a href="#faq">常见问题</a>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Posses · 高性能网络中继与加密传输协议</h1>
+      <p>Posses 致力于构建严谨、高效且持久稳定的跨区域网络中继链路。采用专有加密传输核心，为各类高强度数据交互场景提供底层架构支持。</p>
+    </div>
+    <div class="hero-panel">
+      <h3>链路状态监控面板</h3>
+      <div class="metric-row">
+        <span>可用节点状态</span>
+        <span>正常运转 (100%)</span>
+      </div>
+      <div class="metric-row">
+        <span>平均端到端延迟</span>
+        <span>38.4 ms</span>
+      </div>
+      <div class="metric-row">
+        <span>核心协议版本</span>
+        <span>v4.2.1-stable</span>
+      </div>
+      <div class="metric-row">
+        <span>当前中继负载</span>
+        <span>14.2%</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="features">
+    <h2>架构特性</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>多路径冗余</h3>
+        <p>动态探测网络状况，多条独立链路并行传输，在单一路径波动时实现毫秒级无感热切换。</p>
+      </div>
+      <div class="card">
+        <h3>零日志安全策略</h3>
+        <p>系统核心不保留任何传输日志与访问源记录，所有交互数据均经过端到端高强度加密处理。</p>
+      </div>
+      <div class="card">
+        <h3>精细化流控</h3>
+        <p>针对不同应用场景提供自适应带宽分配，保障高优先级交互请求的低延迟与高吞吐。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <h2>服务配置选项</h2>
+    <div class="plan-list">
+      <div class="plan-item">
+        <div>
+          <div class="plan-name">基础版</div>
+        </div>
+        <div>
+          <ul class="plan-features">
+            <li>每月 100GB 极速流量</li>
+            <li>支持 3 台设备同时在线</li>
+            <li>解锁基础流媒体</li>
+            <li>普通线路节点池</li>
+          </ul>
+        </div>
+        <div class="plan-pricing">
+          <div class="price-tag">¥15/月</div>
+          <div class="price-annual">按年付仅需 ¥150/年</div>
+        </div>
+      </div>
+      <div class="plan-item">
+        <div>
+          <div class="plan-name">旗舰版</div>
+        </div>
+        <div>
+          <ul class="plan-features">
+            <li>每月 300GB 极速流量</li>
+            <li>支持 5 台设备同时在线</li>
+            <li>全节点原生流媒体解锁</li>
+            <li>IPLC 专线游戏加速优化</li>
+            <li>7x24 优先工单支持</li>
+          </ul>
+        </div>
+        <div class="plan-pricing">
+          <div class="price-tag">¥35/月</div>
+          <div class="price-annual">按年付仅需 ¥350/年</div>
+        </div>
+      </div>
+      <div class="plan-item">
+        <div>
+          <div class="plan-name">团队版</div>
+        </div>
+        <div>
+          <ul class="plan-features">
+            <li>每月 1000GB 极速流量</li>
+            <li>支持 20 台设备同时在线</li>
+            <li>VIP 专属高带宽节点</li>
+            <li>支持企业定制路由</li>
+            <li>专属客户经理服务</li>
+          </ul>
+        </div>
+        <div class="plan-pricing">
+          <div class="price-tag">¥85/月</div>
+          <div class="price-annual">按年付仅需 ¥850/年</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <h2>使用说明</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>01 / 账户开通</h3>
+        <p>选择合适的配置方案完成初始化注册，系统将在数秒内自动开通专属节点资源与接入凭证。</p>
+      </div>
+      <div class="card">
+        <h3>02 / 客户端配置</h3>
+        <p>下载适配您操作系统的标准客户端，通过一键导入链接或扫描专属配置码完成接入。</p>
+      </div>
+      <div class="card">
+        <h3>03 / 启动连接</h3>
+        <p>选择推荐的最优中继节点，点击连接即可开始享受高稳定、低延迟的加密传输服务。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>常见问题</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-num">01</div>
+        <div class="faq-question">Posses 支持哪些主流操作系统与客户端？</div>
+        <div class="faq-answer">系统全面兼容 Windows、macOS、Linux、iOS 以及 Android 等主流平台，推荐配合各平台标准开源客户端使用以获得最佳性能。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-num">02</div>
+        <div class="faq-question">流量额度是否区分上下行计算？</div>
+        <div class="faq-answer">仅统计有效的外网出口下行与上行总流量，内部局域网传输及测速流量不计入当月配额。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-num">03</div>
+        <div class="faq-question">如何更改或升级当前的配置方案？</div>
+        <div class="faq-answer">您可随时在用户控制台中对现有服务进行升级，系统将根据剩余有效天数自动折算差价，无需重新配置客户端。</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>© Posses Network Infrastructure. All rights reserved.</p>
+</footer><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>

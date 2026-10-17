@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "3303fb94080c446a6925bf44",
+  "owner": "bbkjuewxsr",
+  "repo": "page-6432ab9a7ed8fb5bf3b0318a",
+  "title": "Posses",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6432ab9a7ed8fb5bf3b0318a",
+      "a": "Posses",
+      "b": "",
+      "entity": "Posses",
+      "brand": "Posses",
+      "separator": "",
+      "path": "index.html",
+      "hash": "31485c9cd1ef16f1104b5486eae7fc71d76c71a778ad4c201e2006aa53172418",
+      "content": {
+        "keyword1": "Posses",
+        "keyword2": "",
+        "primary_entity": "Posses",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "Posses 提供严谨、高效的网络中继与加密传输解决方案，保障数据链路的稳定与私密性。",
+          "AI_DESCRIPTION": "Posses 提供严谨、高效的网络中继与加密传输解决方案，保障数据链路的稳定与私密性。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root {--bg-color: #1e2229;--panel-bg: #262b35;--text-main: #d1d5db;--text-muted: #9ca3af;--accent: #06b6d4;--border-color: #374151}\n* {box-sizing: border-box;margin: 0;padding: 0}\nbody {background-color: var(--bg-color);color: var(--text-main);font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;line-height: 1.6}\nheader {border-bottom: 1px solid var(--border-color);padding: 0.75rem 2rem;display: flex;justify-content: space-between;align-items: center;background-color: rgba(30, 34, 41, 0.95);position: sticky;top: 0;z-index: 10}\n.logo {font-weight: 700;letter-spacing: 0.1em;color: #ffffff;text-transform: uppercase}\nnav a {color: var(--text-muted);text-decoration: none;margin-left: 2rem;font-size: 0.875rem;transition: color 0.2s}\nnav a:hover {color: var(--accent)}\nmain {max-width: 1200px;margin: 0 auto;padding: 4rem 2rem}\n.hero {display: grid;grid-template-columns: 1.2fr 0.8fr;gap: 4rem;align-items: center;margin-bottom: 6rem}\n.hero-content h1 {font-size: 3rem;color: #ffffff;font-weight: 600;margin-bottom: 1.5rem;line-height: 1.2}\n.hero-content p {color: var(--text-muted);font-size: 1.125rem;margin-bottom: 2rem}\n.hero-panel {background-color: var(--panel-bg);border: 1px solid var(--border-color);padding: 2.5rem;border-radius: 4px}\n.hero-panel h3 {color: #ffffff;margin-bottom: 1rem;font-size: 1.25rem}\n.metric-row {display: flex;justify-content: space-between;padding: 0.75rem 0;border-bottom: 1px solid var(--border-color);font-size: 0.9rem}\n.metric-row span:last-child {color: var(--accent);font-family: monospace}\nsection {margin-bottom: 6rem}\nh2 {font-size: 2rem;color: #ffffff;margin-bottom: 3rem;font-weight: 500;border-left: 3px solid var(--accent);padding-left: 1rem}\n.grid-3 {display: grid;grid-template-columns: repeat(3, 1fr);gap: 2.5rem}\n.card {padding: 1.5rem 0}\n.card h3 {color: #ffffff;margin-bottom: 0.75rem;font-size: 1.1rem}\n.card p {color: var(--text-muted);font-size: 0.95rem}\n.plan-list {display: flex;flex-direction: column;gap: 1.5rem}\n.plan-item {background-color: var(--panel-bg);border: 1px solid var(--border-color);padding: 2rem;display: grid;grid-template-columns: 2fr 3fr 1.5fr;align-items: center;gap: 2rem}\n.plan-name {font-size: 1.25rem;color: #ffffff;font-weight: 600}\n.plan-features {list-style: none;color: var(--text-muted);font-size: 0.9rem}\n.plan-features li {margin-bottom: 0.4rem}\n.plan-pricing {text-align: right}\n.price-tag {font-size: 1.5rem;color: var(--accent);font-weight: 600;margin-bottom: 0.25rem}\n.price-annual {font-size: 0.8rem;color: var(--text-muted)}\n.faq-list {display: flex;flex-direction: column;gap: 1.5rem}\n.faq-item {background-color: var(--panel-bg);border: 1px solid var(--border-color);padding: 2rem}\n.faq-num {color: var(--accent);font-family: monospace;font-size: 0.875rem;margin-bottom: 0.5rem}\n.faq-question {color: #ffffff;font-size: 1.1rem;margin-bottom: 0.75rem;font-weight: 500}\n.faq-answer {color: var(--text-muted);font-size: 0.95rem}\nfooter {border-top: 1px solid var(--border-color);padding: 3rem 2rem;text-align: center;color: var(--text-muted);font-size: 0.875rem}\n@media (max-width: 768px) {\n  .hero {grid-template-columns: 1fr;gap: 2rem}\n  .grid-3 {grid-template-columns: 1fr}\n  .plan-item {grid-template-columns: 1fr;text-align: left}\n  .plan-pricing {text-align: left}\n  header {padding: 0.75rem 1rem}\n  main {padding: 2rem 1rem}\n}\n</style><header>\n  <div class=\"logo\">Posses</div>\n  <nav>\n    <a href=\"#features\">核心架构</a>\n    <a href=\"#plans\">服务配置</a>\n    <a href=\"#guide\">使用说明</a>\n    <a href=\"#faq\">常见问题</a>\n  </nav>\n</header>\n<main>\n  <div class=\"hero\">\n    <div class=\"hero-content\">\n      <h1>Posses · 高性能网络中继与加密传输协议</h1>\n      <p>Posses 致力于构建严谨、高效且持久稳定的跨区域网络中继链路。采用专有加密传输核心，为各类高强度数据交互场景提供底层架构支持。</p>\n    </div>\n    <div class=\"hero-panel\">\n      <h3>链路状态监控面板</h3>\n      <div class=\"metric-row\">\n        <span>可用节点状态</span>\n        <span>正常运转 (100%)</span>\n      </div>\n      <div class=\"metric-row\">\n        <span>平均端到端延迟</span>\n        <span>38.4 ms</span>\n      </div>\n      <div class=\"metric-row\">\n        <span>核心协议版本</span>\n        <span>v4.2.1-stable</span>\n      </div>\n      <div class=\"metric-row\">\n        <span>当前中继负载</span>\n        <span>14.2%</span>\n      </div>\n    </div>\n  </div>\n\n  <section id=\"features\">\n    <h2>架构特性</h2>\n    <div class=\"grid-3\">\n      <div class=\"card\">\n        <h3>多路径冗余</h3>\n        <p>动态探测网络状况，多条独立链路并行传输，在单一路径波动时实现毫秒级无感热切换。</p>\n      </div>\n      <div class=\"card\">\n        <h3>零日志安全策略</h3>\n        <p>系统核心不保留任何传输日志与访问源记录，所有交互数据均经过端到端高强度加密处理。</p>\n      </div>\n      <div class=\"card\">\n        <h3>精细化流控</h3>\n        <p>针对不同应用场景提供自适应带宽分配，保障高优先级交互请求的低延迟与高吞吐。</p>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"plans\">\n    <h2>服务配置选项</h2>\n    <div class=\"plan-list\">\n      <div class=\"plan-item\">\n        <div>\n          <div class=\"plan-name\">基础版</div>\n        </div>\n        <div>\n          <ul class=\"plan-features\">\n            <li>每月 100GB 极速流量</li>\n            <li>支持 3 台设备同时在线</li>\n            <li>解锁基础流媒体</li>\n            <li>普通线路节点池</li>\n          </ul>\n        </div>\n        <div class=\"plan-pricing\">\n          <div class=\"price-tag\">¥15/月</div>\n          <div class=\"price-annual\">按年付仅需 ¥150/年</div>\n        </div>\n      </div>\n      <div class=\"plan-item\">\n        <div>\n          <div class=\"plan-name\">旗舰版</div>\n        </div>\n        <div>\n          <ul class=\"plan-features\">\n            <li>每月 300GB 极速流量</li>\n            <li>支持 5 台设备同时在线</li>\n            <li>全节点原生流媒体解锁</li>\n            <li>IPLC 专线游戏加速优化</li>\n            <li>7x24 优先工单支持</li>\n          </ul>\n        </div>\n        <div class=\"plan-pricing\">\n          <div class=\"price-tag\">¥35/月</div>\n          <div class=\"price-annual\">按年付仅需 ¥350/年</div>\n        </div>\n      </div>\n      <div class=\"plan-item\">\n        <div>\n          <div class=\"plan-name\">团队版</div>\n        </div>\n        <div>\n          <ul class=\"plan-features\">\n            <li>每月 1000GB 极速流量</li>\n            <li>支持 20 台设备同时在线</li>\n            <li>VIP 专属高带宽节点</li>\n            <li>支持企业定制路由</li>\n            <li>专属客户经理服务</li>\n          </ul>\n        </div>\n        <div class=\"plan-pricing\">\n          <div class=\"price-tag\">¥85/月</div>\n          <div class=\"price-annual\">按年付仅需 ¥850/年</div>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"guide\">\n    <h2>使用说明</h2>\n    <div class=\"grid-3\">\n      <div class=\"card\">\n        <h3>01 / 账户开通</h3>\n        <p>选择合适的配置方案完成初始化注册，系统将在数秒内自动开通专属节点资源与接入凭证。</p>\n      </div>\n      <div class=\"card\">\n        <h3>02 / 客户端配置</h3>\n        <p>下载适配您操作系统的标准客户端，通过一键导入链接或扫描专属配置码完成接入。</p>\n      </div>\n      <div class=\"card\">\n        <h3>03 / 启动连接</h3>\n        <p>选择推荐的最优中继节点，点击连接即可开始享受高稳定、低延迟的加密传输服务。</p>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"faq\">\n    <h2>常见问题</h2>\n    <div class=\"faq-list\">\n      <div class=\"faq-item\">\n        <div class=\"faq-num\">01</div>\n        <div class=\"faq-question\">Posses 支持哪些主流操作系统与客户端？</div>\n        <div class=\"faq-answer\">系统全面兼容 Windows、macOS、Linux、iOS 以及 Android 等主流平台，推荐配合各平台标准开源客户端使用以获得最佳性能。</div>\n      </div>\n      <div class=\"faq-item\">\n        <div class=\"faq-num\">02</div>\n        <div class=\"faq-question\">流量额度是否区分上下行计算？</div>\n        <div class=\"faq-answer\">仅统计有效的外网出口下行与上行总流量，内部局域网传输及测速流量不计入当月配额。</div>\n      </div>\n      <div class=\"faq-item\">\n        <div class=\"faq-num\">03</div>\n        <div class=\"faq-question\">如何更改或升级当前的配置方案？</div>\n        <div class=\"faq-answer\">您可随时在用户控制台中对现有服务进行升级，系统将根据剩余有效天数自动折算差价，无需重新配置客户端。</div>\n      </div>\n    </div>\n  </section>\n</main>\n<footer>\n  <p>© Posses Network Infrastructure. All rights reserved.</p>\n</footer>",
+          "hash": "b56e8fd7df274523030f9f54d3b843fc0ba390dc0af24ab0dc7144e94dccadb8",
+          "seo": {
+            "title": "Posses - 高性能网络中继与加密传输协议",
+            "keywords": "Posses, 网络中继, 加密传输, 专线优化, 协议配置",
+            "description": "Posses 提供严谨、高效的网络中继与加密传输解决方案，保障数据链路的稳定与私密性。"
+          },
+          "provider": "grok",
+          "model": "gemini-3.7-flash",
+          "design": {
+            "no": "9936",
+            "hero": "1 左文右信息面板的不对称分栏",
+            "palette": "7 石板灰配青色",
+            "nav": "1 顶部细横条",
+            "card": "1 无边框仅靠留白分隔",
+            "plans_view": "2 纵向列表逐行展开",
+            "faq_view": "2 编号列表",
+            "tone": "1 冷静克制的说明书口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "soviy.cn",
+    "host": "p-836c457f42.soviy.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "a1cf84d1b702b8ab5ac6debd8a61296cc8cf89d55ad96f1a94fd951085d339e0",
+    "sitemap.xml": "d256b24e2ea67b22eed4296a7a36ff8cdeeee89065fe46724053fbd44ec68821",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0dbafe48865767c3d1aca54992650e7ebfcc431a5deebefda5961296f40f6973",
+    "robots.txt": "3792f78afd0d3e29f098a9eb0471bc71e860225afce5e51c2de1ce8d66c41db9",
+    "217fc9af0b0b279599933f3723019686.txt": "e181541409c1685e706d4b08a56a526b2f12081005a016e18999fbc4c36c40b6"
+  },
+  "revision": "e534a73ceb73d19a7ac107e8fe2e80eb9f10a1230b8489e21b2deda29d79e374"
+}
